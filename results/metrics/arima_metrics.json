@@ -1,0 +1,8 @@
+{
+    "Model": "ARIMA(2,1,2)",
+    "Segment": 0,
+    "MAE": 1.718555530478524,
+    "RMSE": 5.178710082174786,
+    "Forecast_Horizon": 6,
+    "Test_Observations": 1422
+}

@@ -1,0 +1,8 @@
+{
+    "Model": "SARIMA(1,1,1)(1,0,0,144)",
+    "Target": "Power",
+    "Forecast_Type": "Fixed-origin",
+    "Forecast_Observations": 1426,
+    "MAE": 20.15008422819849,
+    "RMSE": 34.04584946093438
+}

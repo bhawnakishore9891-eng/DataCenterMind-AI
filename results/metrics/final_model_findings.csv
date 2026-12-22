@@ -1,0 +1,5 @@
+Model,MAE,RMSE,Evaluation
+"ARIMA(2,1,2)",18.744107734989072,33.1314503972386,Segment 0 - Fixed Origin
+"SARIMA(1,1,1)(1,0,0,144)",20.1500842,34.0458495,Segment 0 - Fixed Origin
+Baseline LSTM,2.2834124,4.9413292,"Segment 0 - Multi-segment trained, Segment 0 tested"
+LSTM with Attention,3.319905,5.4836133,"Segment 0 - Multi-segment trained, Segment 0 tested"
