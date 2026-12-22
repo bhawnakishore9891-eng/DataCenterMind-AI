@@ -210,3 +210,19 @@ GitHub: https://github.com/bhawnakishore9891-eng
 ---
 
 *DataCenterMind AI — Exploring intelligent forecasting for data center workload, energy, and thermal analysis.*
+
+## 📊 Dashboard Preview
+
+![Dashboard](results/dashboard.png)
+
+## 📸 Project Screenshots
+
+![Screenshot 1](<results/Screenshot 2026-12-22 122941.png>)
+
+![Screenshot 2](<results/Screenshot 2026-12-22 122959.png>)
+
+![Screenshot 3](<results/Screenshot 2026-12-22 123030.png>)
+
+![Screenshot 4](<results/Screenshot 2026-12-22 123040.png>)
+
+![Screenshot 5](<results/Screenshot 2026-12-22 123050.png>)
